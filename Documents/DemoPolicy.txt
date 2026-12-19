@@ -1,0 +1,7 @@
+FICTIONAL DEMONSTRATION POLICY
+This is a fake policy document.
+
+Section 1 — Abe Insurance Processing times
+
+All Abe Insurance requests must be processed
+within 24 hours of receipt.
